@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [3.0.6] - 2026-12-16
+
+### Added
+
+### Changed
+
+### Fixed
+- Spamhaus PBL hits are only tagged for the connecting IP and `Received` header IPs, not for IP-like strings in the body or attachments (`RECEIVED_SPAMHAUS_PBL`, `RCVD_UNAUTH_PBL`).
+
 ## [3.0.5] - 2026-11-27
 
 ### Added
