@@ -46,18 +46,6 @@ priority = 1007
 condition = [ { if = "($X_HDR_X_PHP_ORIGINATING_SCRIPT || $HAS_PHPMAILER_SIG) && $HAS_WP_URI && ($PHISHING || $CRACKED_SURBL || $PH_SURBL_MULTI || $DBL_PHISH || $DBL_ABUSE_PHISH || $URIBL_BLACK || $PHISHED_OPENPHISH || $PHISHED_PHISHTANK)", then = "'HACKED_WP_PHISHING'" },
  			  { else = false } ]
 
-[rule.STWT_COMPROMISED_ACCT_BULK]
-scope = "any"
-priority = 1008
-condition = [ { if = "($X_HDR_X_ORIGINATING_IP || $RCVD_VIA_SMTP_AUTH) && $DCC_BULK", then = "'COMPROMISED_ACCT_BULK'" },
- 			  { else = false } ]
-
-[rule.STWT_UNDISC_RCPTS_BULK]
-scope = "any"
-priority = 1009
-condition = [ { if = "$DCC_BULK && ($MISSING_TO || $UNDISC_RCPT)", then = "'UNDISC_RCPTS_BULK'" },
- 			  { else = false } ]
-
 [rule.STWT_RCVD_UNAUTH_PBL]
 scope = "any"
 priority = 1010

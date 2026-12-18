@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [3.0.7] - Unreleased
+
+### Added
+
+### Changed
+
+### Fixed
+- Removed the `STWT_COMPROMISED_ACCT_BULK` and `STWT_UNDISC_RCPTS_BULK` rules and the `DCC_BULK`, `COMPROMISED_ACCT_BULK` and `UNDISC_RCPTS_BULK` scores, which depended on a DCC check that Stalwart does not perform.
+
 ## [3.0.6] - 2026-12-16
 
 ### Added
