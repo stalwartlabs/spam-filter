@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org/).
 
-## [3.0.8] - Unreleased
+## [3.0.8] - 2026-12-20
 
 ### Added
 - `url-rewriters` list of services that rewrite links, with Microsoft Defender Safe Links. Links rewritten by a listed service are checked for `PHISHING` by their original destination.
